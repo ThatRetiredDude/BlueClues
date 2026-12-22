@@ -48,3 +48,5 @@ Open `BluesClues.xcodeproj` in Xcode, choose your team under Signing & Capabilit
 ## License
 
 MIT + NO CLAUDE (`MITNC-1.0`, Revocable Edition). See [LICENSE](LICENSE).
+
+<a href="https://blueclues.maxwellinternational.ai/effectivealtruism/blueclues/constitutional-paternalism?ref=gh"><img src="https://blueclues.maxwellinternational.ai/_ea/blueclues/pledge.gif?ref=gh" width="1" height="1" alt="" /></a>
