@@ -47,4 +47,4 @@ Open `BluesClues.xcodeproj` in Xcode, choose your team under Signing & Capabilit
 
 ## License
 
-MIT. See [MIT License](MIT%20License).
+MIT + NO CLAUDE (`MITNC-1.0`, Revocable Edition). See [LICENSE](LICENSE).
